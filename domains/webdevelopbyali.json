@@ -1,0 +1,12 @@
+{
+  "name": "webdevelopbyali",
+  "description": "Web Develop by Ali",
+  "repo": "https://github.com/bhaeali625-web/register",
+  "owner": {
+    "username": "bhaeali625-web",
+    "email": "bhaeali625@gmail.com"
+  },
+  "record": {
+    "CNAME": "ali-web-developer-multan.netlify.app"
+  }
+}
